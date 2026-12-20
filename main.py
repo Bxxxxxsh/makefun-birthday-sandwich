@@ -1,12 +1,13 @@
-"""The Funniest One-Line Excuse for Forgetting a Birthday.
+"""One-line excuse for forgetting a birthday (137 of 200 characters).
 
-Remembering a birthday so hard yesterday that the brain filed it under done, with a sandwich.
+Remembered so hard yesterday that the brain filed it under done, sandwich and all.
 """
 
 from pathlib import Path
 
 LINE = (
-    "I didn't forget your birthday - I remembered it so hard yesterday that my brain filed it under 'done' and celebrated you with a sandwich."
+    "I didn't forget your birthday - I remembered it so hard yesterday "
+    "that my brain filed it under 'done' and celebrated you with a sandwich."
 )
 
 
